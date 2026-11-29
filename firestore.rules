@@ -4,7 +4,7 @@ service cloud.firestore {
 
     function signedIn() { return request.auth != null; }
     function isSuper() {
-      return signedIn() && request.auth.token.email == 'ahaan@tintinopedia.com'
+      return signedIn() && request.auth.token.email.lower() in ['ahaan@tintinopedia.com', 'joydev@gmail.com']
         && request.auth.token.email_verified == true;
     }
     function meRef() { return /databases/$(database)/documents/users/$(request.auth.uid); }

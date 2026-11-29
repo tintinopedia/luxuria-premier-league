@@ -2,7 +2,7 @@ rules_version = '2';
 service firebase.storage {
   match /b/{bucket}/o {
     function signedIn() { return request.auth != null; }
-    function isSuper() { return signedIn() && request.auth.token.email == 'ahaan@tintinopedia.com'; }
+    function isSuper() { return signedIn() && request.auth.token.email.lower() in ['ahaan@tintinopedia.com', 'joydev@gmail.com']; }
     function perms() {
       return firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.permissions;
     }

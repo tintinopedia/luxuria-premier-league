@@ -14,7 +14,7 @@ Dark-themed, real-time T20 league site. **Next.js 14 (App Router) + Tailwind** f
 | Scorer console ("Let's Score") | `/score`, `/score/[id]` |
 | CMS: User Management, Roles, Role Permissions, Teams & Members, Tournaments & Matches, Content | `/cms/*` |
 
-Super admin: **ahaan@tintinopedia.com** (set in `.env` and hard-coded in `firestore.rules` / `storage.rules`; change all three together).
+Super admins: **ahaan@tintinopedia.com** and **joydev@gmail.com** (listed in `lib/firebase.js`, `firestore.rules` and `storage.rules`; change all three together).
 
 ## 1. Firebase setup (one time)
 
